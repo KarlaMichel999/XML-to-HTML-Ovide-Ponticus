@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://vault.tei-c.org/P5/current/xml/tei/custom/schema/relaxng/tei_all.rng" schematypens="http://relaxng.org/ns/structure/1.0" type="application/xml" ?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>Édition critique numérique factice</title>
+                <author>Karla Michel Michaut</author>
+            </titleStmt>
+            <publicationStmt>
+                <p>Ce document correspond à une édition critique ....</p>
+            </publicationStmt>
+            <sourceDesc>
+                <listWit>
+                    <witness xml:id="a1">Paris, Les Belles Lettres</witness>
+                </listWit>
+                <listPerson>
+                    <person xml:id="Ovi">
+                        <persName>Ovide</persName>
+                    </person>
+                    <person xml:id="Jacq">
+                        <persName>Jacques André</persName>
+                    </person>
+                </listPerson>
+                <listPlace>
+                    <place xml:id="Tomis">
+                        <placeName>Tomis</placeName>
+                    </place>
+                    <place xml:id="Paris">
+                        <placeName>Paris</placeName>
+                    </place>
+                </listPlace>
+            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <langUsage>
+                <language ident="fr">Français</language>
+                <language ident="lat">Latin</language>
+            </langUsage>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <pb edRef="#A" n="3v" />
+            <div>
+                <label>Occurence 1 :</label>
+            </div>
+            <p> Qu'à cette voix le feu s'élève pieusement de l'autel chargé d'offrandes et qu'une aigrette brillante de flamme donne un bon <app> <lem>présage</lem> <rdg wit="#A #T">omen</rdg> </app> <cit type="source"> <quote> surgat ad hanc uocem plena pius ignis ab ara, det que bonum uoto lucidus <app> <lem>omen</lem> <rdg wit="#A #T">présage</rdg> </app> apex </quote> <bibl> cf. Ovide, Ponticus, livre 4, chant 9, vers 53 (traduction : ANDRE Jacques) </bibl> </cit> </p>
+            <div>
+                <label>Occurence 2 :</label>
+                <p> Je souhaite qu'il soit exaucé et, pour que la réalité confirme mon <app> <lem>augure</lem> <rdg wit="#T">omen</rdg> </app>, je demande que tu puisses le lire en bonne santé, mon ami. <cit> <quote> Quae rata sit, cupio, rebus que ut comprobet <app> <lem>omen</lem> <rdg wit="#T">augure</rdg> </app> te precor a saluo possit, amice, legi.</quote> <bibl> Cf. Ovide, Ponticus, livre 2, chant 5, vers 3 (traduction : ANDRE Jacques) </bibl> </cit> </p>
+            </div>
+            <div>
+                <label> Occurence 3 : </label>
+                <p> La perfide Germaine jette ses lances condamnées. Tu conviendras bientôt de la valeur de mon <app> <lem>présage</lem> <rdg wit="#T">omen</rdg> </app> <cit> <quote> perfida damnatas Germania proicit hastas : iam pondus dices <app> <lem>omen</lem> <rdg wit="#T">présage</rdg> </app> habere meum.</quote> <bibl> Cf. Ovide, Ponticus, livre 3, chant 4, vers 97 (traduction : ANDRE Jacques) </bibl> </cit> </p>
+            </div>
+            <div>
+                <label> Occurence 4 : </label>
+                <p> Ajoute -et puisse mon <app> <lem>présage</lem><rdg wit="#A #T">omen</rdg> </app> se vérifier ! Que tu as peut-être déjà trouvé le bonheur dans un nouveau mariage. <cit> <quote> adde quod (atque utinam uerum mihi uenerit <app> <lem>omen</lem> <rdg wit="#T">présage</rdg> </app>) coniugio felix iam potes esse nouo.</quote> <bibl> Cf. Ovide, Ponticus, livre 4, chant 11, vers 21 (traduction : ANDRE Jacques) </bibl> </cit> </p>
+            </div>
+            <div>
+                <label> Occurence 5 : </label>
+                <p> Si, de mon vivant, ton laurier est porté dans les temples, tu diras que mes <app> <lem>prédictions</lem><rdg wit="#A #T">omina (omen)</rdg> </app> ont été deux fois véridiques. <cit> <quote> quodsi me saluo dabitur tua laurea templis, <app> <lem>omina</lem> <rdg wit="#T">prédictions</rdg> </app> bis dices uera fuisse mea. </quote> <bibl> Cf. Ovide, Ponticus, livre 2, chant 1, vers 67 (traduction : ANDRE Jacques) </bibl> </cit> </p>
+            </div>
+        </body>
+    </text>
+</TEI>

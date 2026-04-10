@@ -1,0 +1,165 @@
+<!DOCTYPE HTML>
+<html lang="en">
+	<label>
+		<title>XML-to-HTML</title>
+		<meta name="title" content="Modèle XML vers HTML [Modifier pour changer le titre du projet]">
+        <meta name="description" content="Ce modèle de document HTML affiche des éléments XML qui sont stylisés lors du rendu [Modifier pour changer la description du projet]">
+        <meta name="lang" content="fr">
+	</label>
+    <style>
+        .inline-block {
+            display: inline-block;
+        }
+        .clickable-note {
+            font-style: initial;
+            font-weight: bold;
+            display: inline;
+            cursor: pointer;
+            background: aliceblue;
+            padding: 5px;
+        }
+        .note-content {
+            display: block;
+            position: initial;
+            background: #fff;
+            border: 1px solid #ccc;
+            padding: 10px;
+        }
+    </style>
+	<bodyHTML style="text-align: justify">
+<!-- Copier ici le XML que vous éditez par ailleurs un fichier du type "nom-prenom.xml" -->
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="https://vault.tei-c.org/P5/current/xml/tei/custom/schema/relaxng/tei_all.rng" schematypens="http://relaxng.org/ns/structure/1.0" type="application/xml" ?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title>Édition critique numérique factice</title>
+                <author>Karla Michel Michaut</author>
+            </titleStmt>
+            <publicationStmt>
+                <p>Ce document correspond à une édition critique ....</p>
+            </publicationStmt>
+            <sourceDesc>
+                <listWit>
+                    <witness xml:id="a1">Paris, Les Belles Lettres</witness>
+                </listWit>
+                <listPerson>
+                    <person xml:id="Ovi">
+                        <persName>Ovide</persName>
+                    </person>
+                    <person xml:id="Jacq">
+                        <persName>Jacques André</persName>
+                    </person>
+                </listPerson>
+                <listPlace>
+                    <place xml:id="Tomis">
+                        <placeName>Tomis</placeName>
+                    </place>
+                    <place xml:id="Paris">
+                        <placeName>Paris</placeName>
+                    </place>
+                </listPlace>
+            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <langUsage>
+                <language ident="fr">Français</language>
+                <language ident="lat">Latin</language>
+            </langUsage>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <pb edRef="#A" n="3v" />
+            <div>
+                <label>Occurence 1 :</label>
+            </div>
+            <p> Qu'à cette voix le feu s'élève pieusement de l'autel chargé d'offrandes et qu'une aigrette brillante de flamme donne un bon <app> <lem>présage</lem> <rdg wit="#A #T">omen</rdg> </app> <cit type="source"> <quote> surgat ad hanc uocem plena pius ignis ab ara, det que bonum uoto lucidus <app> <lem>omen</lem> <rdg wit="#A #T">présage</rdg> </app> apex </quote> <bibl> cf. Ovide, Ponticus, livre 4, chant 9, vers 53 (traduction : ANDRE Jacques) </bibl> </cit> </p>
+            <div>
+                <label>Occurence 2 :</label>
+                <p> Je souhaite qu'il soit exaucé et, pour que la réalité confirme mon <app> <lem>augure</lem> <rdg wit="#T">omen</rdg> </app>, je demande que tu puisses le lire en bonne santé, mon ami. <cit> <quote> Quae rata sit, cupio, rebus que ut comprobet <app> <lem>omen</lem> <rdg wit="#T">augure</rdg> </app> te precor a saluo possit, amice, legi.</quote> <bibl> Cf. Ovide, Ponticus, livre 2, chant 5, vers 3 (traduction : ANDRE Jacques) </bibl> </cit> </p>
+            </div>
+            <div>
+                <label> Occurence 3 : </label>
+                <p> La perfide Germaine jette ses lances condamnées. Tu conviendras bientôt de la valeur de mon <app> <lem>présage</lem> <rdg wit="#T">omen</rdg> </app> <cit> <quote> perfida damnatas Germania proicit hastas : iam pondus dices <app> <lem>omen</lem> <rdg wit="#T">présage</rdg> </app> habere meum.</quote> <bibl> Cf. Ovide, Ponticus, livre 3, chant 4, vers 97 (traduction : ANDRE Jacques) </bibl> </cit> </p>
+            </div>
+            <div>
+                <label> Occurence 4 : </label>
+                <p> Ajoute -et puisse mon <app> <lem>présage</lem><rdg wit="#A #T">omen</rdg> </app> se vérifier ! Que tu as peut-être déjà trouvé le bonheur dans un nouveau mariage. <cit> <quote> adde quod (atque utinam uerum mihi uenerit <app> <lem>omen</lem> <rdg wit="#T">présage</rdg> </app>) coniugio felix iam potes esse nouo.</quote> <bibl> Cf. Ovide, Ponticus, livre 4, chant 11, vers 21 (traduction : ANDRE Jacques) </bibl> </cit> </p>
+            </div>
+            <div>
+                <label> Occurence 5 : </label>
+                <p> Si, de mon vivant, ton laurier est porté dans les temples, tu diras que mes <app> <lem>prédictions</lem><rdg wit="#A #T">omina (omen)</rdg> </app> ont été deux fois véridiques. <cit> <quote> quodsi me saluo dabitur tua laurea templis, <app> <lem>ominas</lem> <rdg wit="#T">prédictions</rdg> </app> bis dices uera fuisse mea. </quote> <bibl> Cf. Ovide, Ponticus, livre 2, chant 1, vers 67 (traduction : ANDRE Jacques) </bibl> </cit> </p>
+            </div>
+        </body>
+    </text>
+</TEI>
+<!-- Copier ici le XML que vous éditez par ailleurs un fichier du type "nom-prenom.xml" -->
+	</bodyHTML>
+		<script>
+			function updateCssStyle() {
+				let items1_1 = getXmlElements("//lem");
+				setCssStyle(items1_1, "font-weight", "bold");
+				let items1_2 = getXmlElements("//rdg");
+				setCssStyle(items1_2, "color", "blue");
+				let items2 = getXmlElements("//cit");
+				setCssStyle(items2, "font-style", "italic");
+				let items3 = getXmlElements("//bibl");
+				setCssStyle(items3, "font-style", "italic");
+				let items4 = getXmlElements("//witness");
+				setCssStyle(items4, "padding-left", "15px");
+				let items5 = getXmlElements("//person");
+				setCssStyle(items5, "padding-left", "15px");
+				let items6 = getXmlElements("//place");
+				setCssStyle(items6, "padding-left", "15px");
+                let items7 = getXmlElements("//label");
+				setCssStyle(items7, "font-weight", "bold");
+			}
+
+			function addHtmlTags() {
+				let items1_1 = getXmlElements("//author");
+				addHtmlTagsAfter(items1_1, "<span style='font-weight: bold;'> (Auteur)</span>");
+				let items1_2 = getXmlElements("//witness");
+				addHtmlTagsBefore(items1_2, "<br/>");
+				addHtmlTagsBefore(items1_2, "<br/>");
+				let items2_1 = getXmlElements("//publicationStmt");
+				addHtmlTagsAfter(items2_1, "<span style='font-weight: bold;'>Liste témoins: </span></br></br>");
+				let items2_2 = getXmlElements("//publicationStmt");
+				addHtmlTagsAfter(items2_2, "<br/>");
+				addHtmlTagsAfter(items2_2, "<br/>");
+				let items3_1 = getXmlElements("//listWit");
+				addHtmlTagsAfter(items3_1, "<span style='font-weight: bold;'>Liste personnes: </span></br></br>");
+				let items3_2 = getXmlElements("//witness");
+				let items3_3 = getXmlElements("//person");
+				addHtmlTagsBefore(items3_3, "<br/>");
+				addHtmlTagsBefore(items3_3, "<br/>");
+				let items4_1 = getXmlElements("//listPerson");
+				addHtmlTagsAfter(items4_1, "<span style='font-weight: bold;'>Liste lieux: </span></br></br>");
+				let items4_2 = getXmlElements("//listPlace");
+				let items5 = getXmlElements("//fileDesc");
+				addHtmlTagsAfter(items5, "</br></br><span style='font-weight: bold;'>Langue du texte: </span>");
+				let items6 = getXmlElements("//text");
+				addHtmlTagsBefore(items6, "</br></br>");
+                let items7 = getXmlElements("//lem");
+				addHtmlTagsAfter(items7, "<span>: </span");
+			}
+
+            function updateHtmlTags() {
+				let items1 = getXmlElements("//app");
+                let items2 = getSomeHtmlTags(items1, "lem");
+                criticalApparatus(items1, items2, "<span style='font-weight: bold; background-color: blanchedalmond;'>{{lem}}</span><details class='inline-block'><summary class='clickable-note'>*</summary><span class='note-content'>{{content}}</span></details>");
+                let items3 = getXmlElements("//cit");
+                let items4 = getSomeHtmlTags(items3, "quote");
+                let items5 = getSomeHtmlTags(items3, "bibl");
+                bibliographicReference(items3, items4, items5, "<span style='font-weight: bold; background-color: lightgoldenrodyellow; font-style: italic'>\“{{quote}}\”</span><details class='inline-block'><summary class='clickable-note'>{{num}}</summary><span class='note-content'>{{bibl}}</span></details>");
+			}
+
+			function removeHtmlTags() {
+				let items1 = getXmlElements("//publicationStmt");
+				setCssStyle(items1, "display", "none");
+			}
+		</script>
+		<script src="utils.js"></script>
+	</body>
+</html>
